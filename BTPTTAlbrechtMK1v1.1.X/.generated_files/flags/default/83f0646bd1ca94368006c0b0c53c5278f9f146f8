@@ -1,0 +1,1 @@
+ -c -mcpu=$(MP_PROCESSOR_OPTION)      -mno-eds-warn  -g -omf=elf -DXPRJ_default=$(CND_CONF)  -legacy-libc  $(COMPARISON_BUILD)  -O0 -msmart-io=1 -Wall -msfr-warn=off   G:\Cuy'val Dar Datenbank\Projekte\Offen\Bluetooth-PTT Albrecht MK1 [U]\Programme (c)\BTPTTAlbrechtMK1v1.1.X\command.c

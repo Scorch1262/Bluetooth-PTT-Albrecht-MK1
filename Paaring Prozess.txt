@@ -1,0 +1,23 @@
+Paaring Prozess
+
+  1. Haupt-Modul einschalten
+  2. ca. 5s warten
+  3. Proteus App Starten
+  4. "Gerätesuche Straten"
+  5. Verbindung mit ""Projektname"" 
+    > Proteus-II auswählen
+  6. Kopplung Bestätigen
+  7. "BT-MAC?" eingeben > Senden
+  8. Ausgabe: "Bluetooth MAC: 00:18:DA:xx:xx:xx
+  9. Ausgegebene MAC Adresse aufschreiben
+ 10. PTT Knopf am PTT-Modul beim einschalten des PTT-Modul gedückt halten
+ 11. ca. 5s warten
+ 12. Proteus App Starten
+ 13. "Gerätesuche Straten"
+ 14. Verbindung mit ""Projektname"" 
+    > Proteus-II auswählen
+ 15. "Host:00:18:DA:xx:xx:xx" eingeben > Senden
+ 16. PTT-Modul auschalten
+ 17. Haupt-Modul auschalten
+ 18. Haupt-Modul einschalten
+ 19. PTT-Modul einschalten
